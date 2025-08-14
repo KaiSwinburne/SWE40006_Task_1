@@ -1,0 +1,21 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Fragment>
+    <ComponentGroup Id="ExampleComponents" Directory="INSTALLFOLDER">
+      <Component Id="TotalCalculator.exe" Guid="52B744F5-B200-40D2-B172-43CC37740BB9">
+        <File Id="TotalCalculator.exe" Name="TotalCalculator.exe" Source="TotalCalculator.exe" />
+      </Component>
+
+	  <Component Id="DLLAddition.dll" Guid="C651BBF5-D143-4B5A-9C71-61C29A1CFD4A">
+		<File Id="DLLAddition.dll" Name="DLLAddition.dll" Source="DLLAddition.dll" />
+	  </Component>
+		
+	  <Component Id="DLLSubtraction.dll" Guid="45949E0E-168B-4153-8FF3-B885E443159C">
+		<File Id="DLLSubtraction.dll" Name="DLLSubtraction.dll" Source="DLLSubtraction.dll" />
+	  </Component>
+		
+	  <Component Id="DLLMultiplication.dll" Guid="2797DB69-8402-41E5-8D0A-5D44041AF4A8">
+		<File Id="DLLMultiplication.dll" Name="DLLMultiplication.dll" Source="DLLMultiplication.dll" />
+	  </Component>
+    </ComponentGroup>
+  </Fragment>
+</Wix>

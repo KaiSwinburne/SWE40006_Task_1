@@ -1,0 +1,8 @@
+﻿<Project Sdk="WixToolset.Sdk/6.0.1">
+  <ItemGroup>
+    <ProjectReference Include="..\DLLAddition\DLLAddition.csproj" />
+    <ProjectReference Include="..\DLLMultiplication\DLLMultiplication.csproj" />
+    <ProjectReference Include="..\DLLSubtraction\DLLSubtraction.csproj" />
+    <ProjectReference Include="..\TotalCalculator\TotalCalculator.csproj" />
+  </ItemGroup>
+</Project>
